@@ -36,7 +36,7 @@ dev = [
   "ruff>=0.17.8",
   "mypy>=2.5.0",
   "hypothesis>=6.168.5",
-  "types-PyYAML>=6.0.12.20261220",
+  "types-PyYAML>=6.0.12.20261226",
 ]
 
 [project.urls]
